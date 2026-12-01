@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Math Club Candidate Verification</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://pyscript.net/releases/2026.7.3/core.css">
+
+    <script type="module"
+    src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>MATH CLUB</h1>
+
+            <p class="subtitle">CANDIDATE VERIFICATION SYSTEM</p>
+
+            <div class="input-group">
+                <label for="first-name">FIRST NAME</label>
+                <input
+                    type="text"
+                    id="first-name"
+                    placeholder="Enter your first name"
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="last-name">LAST NAME</label>
+                <input
+                    type="text"
+                    id="last-name"
+                    placeholder="Enter your last name"
+                >
+            </div>
+
+            <button py-click="candidate_checker">
+                VERIFY CANDIDATE
+            </button>
+
+            <div id="result">
+                Your verification result will appear here.
+            </div>
+
+        </div>
+
+    </div>
+
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>
